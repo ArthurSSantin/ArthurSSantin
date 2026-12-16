@@ -1,109 +1,69 @@
-<h1 align="center">Arthur Serafim Santin</h1>
-
-<p align="center">
-  Engenharia de Software · UNISATC<br>
-  Desenvolvimento web full-stack — JavaScript, React, Node.js e PostgreSQL.
-</p>
-
-<p align="center">
-  <a href="https://arthurssantin.github.io">
-    <img src="https://img.shields.io/badge/Portf%C3%B3lio-arthurssantin.github.io-1F5F4C?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfólio">
-  </a>
-  <a href="https://www.linkedin.com/in/arthur-serafim-santin-792900358">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="https://www.instagram.com/arthurssantin">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
-  </a>
-</p>
-
----
-
-### Sobre
-
-Estudante de Engenharia de Software na UNISATC. Construo aplicações web de ponta a ponta — do modelo de dados no PostgreSQL até a interface — com atenção a testes automatizados e a código sem dependências desnecessárias.
-
-- Atualmente: sistema de controle de estoque em produção, com suíte end-to-end em Playwright rodando no CI.
-- Estudando: React, arquitetura de APIs e modelagem de banco de dados.
-- Aberto a: estágio e projetos colaborativos.
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ArthurSSantin/ArthurSSantin/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ArthurSSantin/ArthurSSantin/output/github-snake.svg">
-  <img alt="Cobrinha comendo o gráfico de contribuições" src="https://raw.githubusercontent.com/ArthurSSantin/ArthurSSantin/output/github-snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ArthurSSantin/ArthurSSantin/main/assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ArthurSSantin/ArthurSSantin/main/assets/header-light.svg">
+  <img alt="Arthur Santin, Engenharia de Software na UNISATC, Criciúma, SC" src="https://raw.githubusercontent.com/ArthurSSantin/ArthurSSantin/main/assets/header-dark.svg" width="100%">
 </picture>
 
-### Stack
+<p align="center">
+  <a href="https://www.linkedin.com/in/arthur-serafim-santin-792900358"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.instagram.com/arthurssantin"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+</p>
 
-**Linguagens**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ArthurSSantin/ArthurSSantin/main/assets/about-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ArthurSSantin/ArthurSSantin/main/assets/about-light.svg">
+  <img alt="Sobre mim: estudo Engenharia de Software na UNISATC (4ª fase); mantenho um PWA de controle de estoque em produção, com testes E2E no CI; modelo regra de negócio direto no PostgreSQL (functions, triggers, views); faço um jogo de pesca 2D em Godot 4 nas horas vagas; construo ferramentas pro dia a dia: lembretes pra oficina, controle de música no Windows; aberto a estágio e projetos colaborativos" src="https://raw.githubusercontent.com/ArthurSSantin/ArthurSSantin/main/assets/about-dark.svg" width="100%">
+</picture>
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-**Frameworks e ferramentas**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ArthurSSantin/ArthurSSantin/main/assets/stats-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ArthurSSantin/ArthurSSantin/main/assets/stats-light.svg">
+  <img alt="Números do meu perfil no GitHub" src="https://raw.githubusercontent.com/ArthurSSantin/ArthurSSantin/main/assets/stats-dark.svg" width="100%">
+</picture>
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ArthurSSantin/ArthurSSantin/main/assets/stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ArthurSSantin/ArthurSSantin/main/assets/stack-light.svg">
+  <img alt="Stack: JavaScript, TypeScript, Python, SQL, HTML, CSS, React, Next.js, Node.js, Supabase, PostgreSQL, Git, GitHub Actions, Vercel" src="https://raw.githubusercontent.com/ArthurSSantin/ArthurSSantin/main/assets/stack-dark.svg" width="100%">
+</picture>
 
-### Projetos
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ArthurSSantin/ArthurSSantin/main/assets/languages-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ArthurSSantin/ArthurSSantin/main/assets/languages-light.svg">
+  <img alt="Linguagens dos meus repositórios públicos" src="https://raw.githubusercontent.com/ArthurSSantin/ArthurSSantin/main/assets/languages-dark.svg" width="100%">
+</picture>
 
-Clique em um projeto para abrir os detalhes. Todos estão também no [portfólio](https://arthurssantin.github.io).
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ArthurSSantin/ArthurSSantin/main/assets/contributions-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ArthurSSantin/ArthurSSantin/main/assets/contributions-light.svg">
+  <img alt="Gráfico das minhas contribuições nos últimos 12 meses" src="https://raw.githubusercontent.com/ArthurSSantin/ArthurSSantin/main/assets/contributions-dark.svg" width="100%">
+</picture>
 
-<details>
-<summary><b><a href="https://github.com/ArthurSSantin/controle-de-estoque">Controle de Estoque de Pneus</a></b> · PWA multiempresa em produção</summary>
-<br>
+<a href="https://github.com/ArthurSSantin/controle-de-estoque">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ArthurSSantin/ArthurSSantin/main/assets/project-controle-de-estoque-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ArthurSSantin/ArthurSSantin/main/assets/project-controle-de-estoque-light.svg">
+  <img alt="Controle de Estoque de Pneus: PWA multiempresa em produção" src="https://raw.githubusercontent.com/ArthurSSantin/ArthurSSantin/main/assets/project-controle-de-estoque-dark.svg" width="100%">
+</picture>
+</a>
 
-PWA multiempresa para controle de estoque: leitura de código de barras pela câmera, importação de NF-e e planilhas, exportação em `.xlsx`/PDF e dashboard de movimentações. Geradores de XLSX e PDF escritos do zero, sem bibliotecas de terceiros. Isolamento de dados por conta via Row Level Security e suíte E2E em Playwright no CI.
+<a href="https://github.com/ArthurSSantin/A-Ultima-Fisgada">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ArthurSSantin/ArthurSSantin/main/assets/project-A-Ultima-Fisgada-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ArthurSSantin/ArthurSSantin/main/assets/project-A-Ultima-Fisgada-light.svg">
+  <img alt="A Última Fisgada: jogo de pesca 2D sobre um neto, um avô e um açude" src="https://raw.githubusercontent.com/ArthurSSantin/ArthurSSantin/main/assets/project-A-Ultima-Fisgada-dark.svg" width="100%">
+</picture>
+</a>
 
-`JavaScript` `Supabase` `PostgreSQL` `Playwright` `PWA` &nbsp;·&nbsp; [demo](https://controle-de-estoque-jade.vercel.app)
-
-</details>
-
-<details>
-
-<details>
-<summary><b><a href="https://github.com/ArthurSSantin/A-Ultima-Fisgada">A Última Fisgada</a></b> · jogo de pesca 2D sobre um neto, um avô e um açude</summary>
-<br>
-
-Começa numa manhã de 2002, com o vô acordando o neto antes do sol. Arremesso com força, minijogo de fisgada, coleção de espécies, e arte e sons gerados por scripts em Python. Portado de um protótipo em Construct 3 para Godot 4.
-
-`Godot 4` `GDScript` `Python`
-
-</details>
-
-<details>
-<summary><b><a href="https://github.com/ArthurSSantin/Trabalho_BDD2">Sistema CRM — Varejo</a></b> · a regra de negócio mora no banco</summary>
-<br>
-
-CRM de varejo com a regra de negócio implementada no banco — functions, procedures, triggers, índices e views analíticas — consumida por uma API REST em Flask. Inclui painel Cliente 360° com o histórico consolidado de cada cliente.
-
-`PostgreSQL` `plpgsql` `Python` `Flask`
-
-</details>
-
-<details>
-<summary><b><a href="https://github.com/Jota-Pais/app-aluno-react">App Aluno em React</a></b> · de HTML/CSS/JS para SPA</summary>
-<br>
-
-Portabilidade de um app em HTML/CSS/JS para uma SPA em React.
-
-`React` `JavaScript`
-
-</details>
-
----
+<a href="https://github.com/ArthurSSantin/Trabalho_BDD2">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ArthurSSantin/ArthurSSantin/main/assets/project-Trabalho_BDD2-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ArthurSSantin/ArthurSSantin/main/assets/project-Trabalho_BDD2-light.svg">
+  <img alt="Sistema CRM — Varejo: a regra de negócio mora no banco" src="https://raw.githubusercontent.com/ArthurSSantin/ArthurSSantin/main/assets/project-Trabalho_BDD2-dark.svg" width="100%">
+</picture>
+</a>
 
 <p align="center">
-  Quer conversar sobre estágio ou sobre algum desses projetos?<br>
-  <a href="https://www.linkedin.com/in/arthur-serafim-santin-792900358">Me chama no LinkedIn</a> ou dá uma volta pelo <a href="https://arthurssantin.github.io">portfólio</a>.
+  Quer conversar sobre estágio ou sobre algum desses projetos? <a href="https://www.linkedin.com/in/arthur-serafim-santin-792900358">Me chama no LinkedIn</a>.<br>
+  <sub>Cards gerados por <code>generate.py</code> e atualizados todo dia pelo GitHub Actions.</sub>
 </p>

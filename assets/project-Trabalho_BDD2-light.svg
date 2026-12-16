@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="128" viewBox="0 0 960 128" role="img" aria-label="Projeto Sistema CRM — Varejo: a regra de negócio mora no banco. Linguagem: HTML. Stars: 0">
+<title>Projeto Sistema CRM — Varejo: a regra de negócio mora no banco. Linguagem: HTML. Stars: 0</title>
+<style>
+.c{animation:pop .5s cubic-bezier(.2,.9,.3,1.3) both;transform-box:fill-box;transform-origin:center}
+.t{animation:fade .9s ease-out both}
+@keyframes pop{from{opacity:0;transform:scale(.2)}to{opacity:1;transform:scale(1)}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.c,.t{animation:none}}
+text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+</style>
+<rect x="0.5" y="0.5" width="959" height="127" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+<rect x="24" y="26" width="13" height="13" rx="2" fill="#ebedf0"/>
+<rect x="40" y="26" width="13" height="13" rx="2" fill="#ebedf0"/>
+<rect x="56" y="26" width="13" height="13" rx="2" fill="#ebedf0"/>
+<rect x="72" y="26" width="13" height="13" rx="2" fill="#ebedf0"/>
+<rect x="88" y="26" width="13" height="13" rx="2" fill="#ebedf0"/>
+<rect x="24" y="42" width="13" height="13" rx="2" fill="#ebedf0"/>
+<rect x="40" y="42" width="13" height="13" rx="2" fill="#ebedf0"/>
+<rect x="56" y="42" width="13" height="13" rx="2" fill="#ebedf0"/>
+<rect x="72" y="42" width="13" height="13" rx="2" fill="#ebedf0"/>
+<rect x="88" y="42" width="13" height="13" rx="2" fill="#ebedf0"/>
+<rect x="24" y="58" width="13" height="13" rx="2" fill="#ebedf0"/>
+<rect x="40" y="58" width="13" height="13" rx="2" fill="#ebedf0"/>
+<rect x="56" y="58" width="13" height="13" rx="2" fill="#ebedf0"/>
+<rect x="72" y="58" width="13" height="13" rx="2" fill="#ebedf0"/>
+<rect x="88" y="58" width="13" height="13" rx="2" fill="#ebedf0"/>
+<rect x="24" y="74" width="13" height="13" rx="2" fill="#ebedf0"/>
+<rect x="40" y="74" width="13" height="13" rx="2" fill="#ebedf0"/>
+<rect x="56" y="74" width="13" height="13" rx="2" fill="#ebedf0"/>
+<rect x="72" y="74" width="13" height="13" rx="2" fill="#ebedf0"/>
+<rect x="88" y="74" width="13" height="13" rx="2" fill="#ebedf0"/>
+<rect x="24" y="90" width="13" height="13" rx="2" fill="#ebedf0"/>
+<rect x="40" y="90" width="13" height="13" rx="2" fill="#ebedf0"/>
+<rect x="56" y="90" width="13" height="13" rx="2" fill="#ebedf0"/>
+<rect x="72" y="90" width="13" height="13" rx="2" fill="#ebedf0"/>
+<rect x="88" y="90" width="13" height="13" rx="2" fill="#ebedf0"/>
+<rect x="24" y="26" width="13" height="13" rx="2" fill="#40c463" class="c" style="animation-delay:0.10s"/>
+<rect x="24" y="42" width="13" height="13" rx="2" fill="#30a14e" class="c" style="animation-delay:0.15s"/>
+<rect x="40" y="42" width="13" height="13" rx="2" fill="#216e39" class="c" style="animation-delay:0.20s"/>
+<rect x="56" y="42" width="13" height="13" rx="2" fill="#40c463" class="c" style="animation-delay:0.25s"/>
+<rect x="40" y="58" width="13" height="13" rx="2" fill="#30a14e" class="c" style="animation-delay:0.25s"/>
+<rect x="24" y="74" width="13" height="13" rx="2" fill="#30a14e" class="c" style="animation-delay:0.25s"/>
+<rect x="88" y="26" width="13" height="13" rx="2" fill="#40c463" class="c" style="animation-delay:0.30s"/>
+<rect x="72" y="42" width="13" height="13" rx="2" fill="#216e39" class="c" style="animation-delay:0.30s"/>
+<rect x="56" y="58" width="13" height="13" rx="2" fill="#40c463" class="c" style="animation-delay:0.30s"/>
+<rect x="40" y="74" width="13" height="13" rx="2" fill="#216e39" class="c" style="animation-delay:0.30s"/>
+<rect x="24" y="90" width="13" height="13" rx="2" fill="#40c463" class="c" style="animation-delay:0.30s"/>
+<rect x="88" y="42" width="13" height="13" rx="2" fill="#30a14e" class="c" style="animation-delay:0.35s"/>
+<rect x="72" y="58" width="13" height="13" rx="2" fill="#30a14e" class="c" style="animation-delay:0.35s"/>
+<rect x="56" y="74" width="13" height="13" rx="2" fill="#216e39" class="c" style="animation-delay:0.35s"/>
+<rect x="72" y="74" width="13" height="13" rx="2" fill="#216e39" class="c" style="animation-delay:0.40s"/>
+<rect x="88" y="74" width="13" height="13" rx="2" fill="#30a14e" class="c" style="animation-delay:0.45s"/>
+<rect x="88" y="90" width="13" height="13" rx="2" fill="#40c463" class="c" style="animation-delay:0.50s"/>
+<text x="128" y="46" font-size="25" font-weight="bold" text-anchor="start" fill="#1f2328" class="t" style="animation-delay:0.30s">Sistema CRM — Varejo</text>
+<text x="128" y="78" font-size="18" font-weight="normal" text-anchor="start" fill="#59636e" class="t" style="animation-delay:0.45s">a regra de negócio mora no banco</text>
+<text x="128" y="108" font-size="15" font-weight="normal" text-anchor="start" fill="#59636e" class="t" style="animation-delay:0.60s">ArthurSSantin/Trabalho_BDD2</text>
+<rect x="786" y="96" width="12" height="12" rx="2" fill="#216e39" class="c" style="animation-delay:0.60s"/>
+<text x="804" y="108" font-size="16" font-weight="normal" text-anchor="start" fill="#1f2328" class="t" style="animation-delay:0.60s">HTML</text>
+<text x="936" y="46" font-size="18" font-weight="normal" text-anchor="end" fill="#59636e" class="t" style="animation-delay:0.60s">★ 0</text>
+</svg>

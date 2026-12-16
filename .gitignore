@@ -1,0 +1,12 @@
+# preview local
+preview.html
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# arquivos locais do editor/assistente
+.claude/
+CLAUDE.md
+CLAUDE.local.md
