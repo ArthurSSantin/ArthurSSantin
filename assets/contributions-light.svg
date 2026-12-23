@@ -395,6 +395,7 @@ text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberatio
 <rect x="886" y="84" width="13" height="13" rx="2" fill="#ebedf0"/>
 <rect x="886" y="100" width="13" height="13" rx="2" fill="#ebedf0"/>
 <rect x="886" y="116" width="13" height="13" rx="2" fill="#ebedf0"/>
+<rect x="886" y="132" width="13" height="13" rx="2" fill="#ebedf0"/>
 <rect x="454" y="116" width="13" height="13" rx="2" fill="#30a14e" class="c" style="animation-delay:1.07s"/>
 <rect x="454" y="132" width="13" height="13" rx="2" fill="#9be9a8" class="c" style="animation-delay:1.08s"/>
 <rect x="454" y="148" width="13" height="13" rx="2" fill="#9be9a8" class="c" style="animation-delay:1.09s"/>
